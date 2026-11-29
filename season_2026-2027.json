@@ -2736,6 +2736,96 @@
       "cuetrackerURL": "https://cuetracker.net/tournaments/uk-championship/2026/8636",
       "matches": [
         {
+          "player1": "Chang Bingyu",
+          "player2": "Zhou Yuelong",
+          "player1Score": 6,
+          "player2Score": 5,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-28",
+          "breaksPlayer1": [
+            134,
+            124,
+            91,
+            75,
+            62,
+            51
+          ],
+          "breaksPlayer2": [
+            104,
+            101,
+            75,
+            66
+          ]
+        },
+        {
+          "player1": "Mark Selby",
+          "player2": "Matthew Selt",
+          "player1Score": 6,
+          "player2Score": 2,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-28",
+          "breaksPlayer1": [
+            87,
+            56,
+            55
+          ],
+          "breaksPlayer2": [
+            52
+          ]
+        },
+        {
+          "player1": "Mark Williams",
+          "player2": "Stephen Maguire",
+          "player1Score": 6,
+          "player2Score": 5,
+          "bestOfFrames": 11,
+          "player1Country": "Wales",
+          "player2Country": "Scotland",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-28",
+          "breaksPlayer1": [
+            101,
+            56,
+            53,
+            51
+          ],
+          "breaksPlayer2": [
+            63,
+            55
+          ]
+        },
+        {
+          "player1": "Kyren Wilson",
+          "player2": "Fan Zhengyi",
+          "player1Score": 6,
+          "player2Score": 3,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-28",
+          "breaksPlayer1": [
+            87,
+            84,
+            59,
+            57
+          ],
+          "breaksPlayer2": [
+            128,
+            84
+          ]
+        },
+        {
           "player1": "Zhang Anda",
           "player2": "Stan Moody",
           "player1Score": 6,
