@@ -2736,6 +2736,26 @@
       "cuetrackerURL": "https://cuetracker.net/tournaments/uk-championship/2026/8636",
       "matches": [
         {
+          "player1": "Mark Allen",
+          "player2": "Yuan Sijun",
+          "player1Score": 6,
+          "player2Score": 3,
+          "bestOfFrames": 11,
+          "player1Country": "Northern Ireland",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-01",
+          "breaksPlayer1": [
+            122,
+            73,
+            64
+          ],
+          "breaksPlayer2": [
+            56
+          ]
+        },
+        {
           "player1": "Chang Bingyu",
           "player2": "Zhou Yuelong",
           "player1Score": 6,
@@ -2759,6 +2779,71 @@
             101,
             75,
             66
+          ]
+        },
+        {
+          "player1": "Barry Hawkins",
+          "player2": "Tom Ford",
+          "player1Score": 6,
+          "player2Score": 0,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-30",
+          "breaksPlayer1": [
+            134,
+            93,
+            68
+          ],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Ding Junhui",
+          "player2": "Ali Carter",
+          "player1Score": 6,
+          "player2Score": 5,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-30",
+          "breaksPlayer1": [
+            120,
+            77,
+            52,
+            52,
+            52
+          ],
+          "breaksPlayer2": [
+            77,
+            75
+          ]
+        },
+        {
+          "player1": "Shaun Murphy",
+          "player2": "Thepchaiya Un-Nooh",
+          "player1Score": 6,
+          "player2Score": 3,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "Thailand",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-30",
+          "breaksPlayer1": [
+            86,
+            77,
+            68,
+            64,
+            57,
+            55,
+            52
+          ],
+          "breaksPlayer2": [
+            140
           ]
         },
         {
@@ -2916,6 +3001,57 @@
           "breaksPlayer2": [
             128,
             84
+          ]
+        },
+        {
+          "player1": "Zhao Xintong",
+          "player2": "Dylan Emery",
+          "player1Score": 6,
+          "player2Score": 3,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "Wales",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-01",
+          "breaksPlayer1": [
+            86,
+            73,
+            65,
+            60,
+            55
+          ],
+          "breaksPlayer2": [
+            140,
+            106,
+            72,
+            62
+          ]
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "Michael Holt",
+          "player1Score": 6,
+          "player2Score": 5,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-11-30",
+          "breaksPlayer1": [
+            70,
+            63,
+            60,
+            58,
+            51
+          ],
+          "breaksPlayer2": [
+            78,
+            63,
+            56,
+            54,
+            53
           ]
         },
         {
