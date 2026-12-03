@@ -2736,6 +2736,51 @@
       "cuetrackerURL": "https://cuetracker.net/tournaments/uk-championship/2026/8636",
       "matches": [
         {
+          "player1": "Chang Bingyu",
+          "player2": "Mark Selby",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-02",
+          "breaksPlayer1": [
+            140,
+            88,
+            57,
+            54,
+            53,
+            50
+          ],
+          "breaksPlayer2": [
+            53
+          ]
+        },
+        {
+          "player1": "Mark Williams",
+          "player2": "Kyren Wilson",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "Wales",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-02",
+          "breaksPlayer1": [
+            80,
+            75,
+            61
+          ],
+          "breaksPlayer2": [
+            69,
+            60,
+            54
+          ]
+        },
+        {
           "player1": "Mark Allen",
           "player2": "Yuan Sijun",
           "player1Score": 6,
@@ -2753,6 +2798,29 @@
           ],
           "breaksPlayer2": [
             56
+          ]
+        },
+        {
+          "player1": "Zhang Anda",
+          "player2": "Xiao Guodong",
+          "player1Score": 6,
+          "player2Score": 3,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-01",
+          "breaksPlayer1": [
+            137,
+            75,
+            71,
+            64,
+            58
+          ],
+          "breaksPlayer2": [
+            60,
+            50
           ]
         },
         {
@@ -2798,6 +2866,27 @@
             68
           ],
           "breaksPlayer2": []
+        },
+        {
+          "player1": "John Higgins",
+          "player2": "Artemijs Zizins",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "Scotland",
+          "player2Country": "Latvia",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-01",
+          "breaksPlayer1": [
+            71,
+            60
+          ],
+          "breaksPlayer2": [
+            86,
+            65,
+            58
+          ]
         },
         {
           "player1": "Ding Junhui",
