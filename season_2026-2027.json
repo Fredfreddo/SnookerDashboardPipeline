@@ -2759,6 +2759,70 @@
           ]
         },
         {
+          "player1": "Shaun Murphy",
+          "player2": "Barry Hawkins",
+          "player1Score": 6,
+          "player2Score": 2,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-02",
+          "breaksPlayer1": [
+            110,
+            76
+          ],
+          "breaksPlayer2": [
+            121
+          ]
+        },
+        {
+          "player1": "Ronnie O\u0027Sullivan",
+          "player2": "Neil Robertson",
+          "player1Score": 6,
+          "player2Score": 3,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "Australia",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-02",
+          "breaksPlayer1": [
+            113,
+            82,
+            79,
+            71,
+            61
+          ],
+          "breaksPlayer2": [
+            60,
+            51
+          ]
+        },
+        {
+          "player1": "Judd Trump",
+          "player2": "Joe O\u0027Connor",
+          "player1Score": 6,
+          "player2Score": 2,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-03",
+          "breaksPlayer1": [
+            93,
+            87,
+            74,
+            66
+          ],
+          "breaksPlayer2": [
+            101,
+            98
+          ]
+        },
+        {
           "player1": "Mark Williams",
           "player2": "Kyren Wilson",
           "player1Score": 6,
@@ -2778,6 +2842,31 @@
             69,
             60,
             54
+          ]
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "Ding Junhui",
+          "player1Score": 6,
+          "player2Score": 5,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-03",
+          "breaksPlayer1": [
+            107,
+            77,
+            70,
+            61,
+            59,
+            52
+          ],
+          "breaksPlayer2": [
+            133,
+            91,
+            52
           ]
         },
         {
