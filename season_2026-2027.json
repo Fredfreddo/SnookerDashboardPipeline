@@ -2737,6 +2737,71 @@
       "matches": [
         {
           "player1": "Chang Bingyu",
+          "player2": "Mark Williams",
+          "player1Score": 6,
+          "player2Score": 0,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "Wales",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-04",
+          "breaksPlayer1": [
+            114,
+            107,
+            59
+          ],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Mark Allen",
+          "player2": "John Higgins",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "Northern Ireland",
+          "player2Country": "Scotland",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-03",
+          "breaksPlayer1": [
+            87,
+            72,
+            70,
+            59
+          ],
+          "breaksPlayer2": [
+            68,
+            68,
+            60,
+            56
+          ]
+        },
+        {
+          "player1": "Zhang Anda",
+          "player2": "Zhao Xintong",
+          "player1Score": 6,
+          "player2Score": 1,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-03",
+          "breaksPlayer1": [
+            115,
+            95,
+            62,
+            60,
+            55,
+            51
+          ],
+          "breaksPlayer2": [
+            60
+          ]
+        },
+        {
+          "player1": "Chang Bingyu",
           "player2": "Mark Selby",
           "player1Score": 6,
           "player2Score": 4,
