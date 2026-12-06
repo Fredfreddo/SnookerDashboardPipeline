@@ -2736,6 +2736,51 @@
       "cuetrackerURL": "https://cuetracker.net/tournaments/uk-championship/2026/8636",
       "matches": [
         {
+          "player1": "Judd Trump",
+          "player2": "Chang Bingyu",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Semi-final",
+          "date": "2026-12-05",
+          "breaksPlayer1": [
+            125,
+            100,
+            62,
+            62,
+            50
+          ],
+          "breaksPlayer2": [
+            51
+          ]
+        },
+        {
+          "player1": "Zhang Anda",
+          "player2": "Mark Allen",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "Northern Ireland",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-04",
+          "breaksPlayer1": [
+            122,
+            97,
+            90,
+            83
+          ],
+          "breaksPlayer2": [
+            94,
+            56,
+            50
+          ]
+        },
+        {
           "player1": "Chang Bingyu",
           "player2": "Mark Williams",
           "player1Score": 6,
@@ -2752,6 +2797,51 @@
             59
           ],
           "breaksPlayer2": []
+        },
+        {
+          "player1": "Judd Trump",
+          "player2": "Ronnie O\u0027Sullivan",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "England",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-04",
+          "breaksPlayer1": [
+            77,
+            66,
+            56
+          ],
+          "breaksPlayer2": [
+            125,
+            95,
+            58
+          ]
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "Shaun Murphy",
+          "player1Score": 6,
+          "player2Score": 2,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-04",
+          "breaksPlayer1": [
+            127,
+            87,
+            80,
+            75,
+            57
+          ],
+          "breaksPlayer2": [
+            89,
+            75
+          ]
         },
         {
           "player1": "Mark Allen",
