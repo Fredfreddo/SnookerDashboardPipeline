@@ -2737,6 +2737,35 @@
       "matches": [
         {
           "player1": "Judd Trump",
+          "player2": "Wu Yize",
+          "player1Score": 10,
+          "player2Score": 6,
+          "bestOfFrames": 19,
+          "player1Country": "England",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Final",
+          "date": "2026-12-06",
+          "breaksPlayer1": [
+            75,
+            66,
+            64,
+            58,
+            54,
+            52
+          ],
+          "breaksPlayer2": [
+            121,
+            87,
+            75,
+            70,
+            62,
+            61,
+            55
+          ]
+        },
+        {
+          "player1": "Judd Trump",
           "player2": "Chang Bingyu",
           "player1Score": 6,
           "player2Score": 4,
@@ -2755,6 +2784,29 @@
           ],
           "breaksPlayer2": [
             51
+          ]
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "Zhang Anda",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Semi-final",
+          "date": "2026-12-05",
+          "breaksPlayer1": [
+            63,
+            55
+          ],
+          "breaksPlayer2": [
+            129,
+            84,
+            64,
+            61,
+            55
           ]
         },
         {
