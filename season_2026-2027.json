@@ -2732,6 +2732,68 @@
       ]
     },
     {
+      "name": "2026 Snooker Shoot Out",
+      "cuetrackerURL": "https://cuetracker.net/tournaments/snooker-shoot-out/2026/8840",
+      "matches": [
+        {
+          "player1": "Alfie Burden",
+          "player2": "Fergal Quinn (II)",
+          "player1Score": 1,
+          "player2Score": 0,
+          "bestOfFrames": 1,
+          "player1Country": "England",
+          "player2Country": "Northern Ireland",
+          "originalIndex": 0,
+          "round": "Last 128",
+          "date": "2026-12-09",
+          "breaksPlayer1": [],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Mahmoud El-Hareedy",
+          "player2": "Mykhailo Larkov",
+          "player1Score": 1,
+          "player2Score": 0,
+          "bestOfFrames": 1,
+          "player1Country": "Egypt",
+          "player2Country": "Ukraine",
+          "originalIndex": 0,
+          "round": "Last 128",
+          "date": "2026-12-09",
+          "breaksPlayer1": [],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Brian Ochoiski",
+          "player2": "Mark Allen",
+          "player1Score": 1,
+          "player2Score": 0,
+          "bestOfFrames": 1,
+          "player1Country": "France",
+          "player2Country": "Northern Ireland",
+          "originalIndex": 0,
+          "round": "Last 128",
+          "date": "2026-12-09",
+          "breaksPlayer1": [],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Liam Pullen",
+          "player2": "Ng On Yee",
+          "player1Score": 1,
+          "player2Score": 0,
+          "bestOfFrames": 1,
+          "player1Country": "England",
+          "player2Country": "Hong Kong",
+          "originalIndex": 0,
+          "round": "Last 128",
+          "date": "2026-12-09",
+          "breaksPlayer1": [],
+          "breaksPlayer2": []
+        }
+      ]
+    },
+    {
       "name": "2026 UK Championship",
       "cuetrackerURL": "https://cuetracker.net/tournaments/uk-championship/2026/8636",
       "matches": [
