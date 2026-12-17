@@ -1580,6 +1580,42 @@
       "cuetrackerURL": "https://cuetracker.net/tournaments/scottish-open/2026/8157",
       "matches": [
         {
+          "player1": "Mark Allen",
+          "player2": "Gary Wilson",
+          "player1Score": 4,
+          "player2Score": 0,
+          "bestOfFrames": 7,
+          "player1Country": "Northern Ireland",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            71
+          ],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Zhang Anda",
+          "player2": "Chang Bingyu",
+          "player1Score": 4,
+          "player2Score": 1,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            122,
+            80
+          ],
+          "breaksPlayer2": [
+            53,
+            52
+          ]
+        },
+        {
           "player1": "Tom Ford",
           "player2": "Chris Wakelin",
           "player1Score": 4,
@@ -1602,6 +1638,27 @@
           ]
         },
         {
+          "player1": "Lyu Haotian",
+          "player2": "Jackson Page",
+          "player1Score": 4,
+          "player2Score": 3,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "Wales",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            103,
+            74,
+            70
+          ],
+          "breaksPlayer2": [
+            75,
+            73
+          ]
+        },
+        {
           "player1": "Si Jiahui",
           "player2": "Jack Lisowski",
           "player1Score": 4,
@@ -1621,6 +1678,101 @@
             96,
             87,
             54
+          ]
+        },
+        {
+          "player1": "Jiang Jun",
+          "player2": "Ben Woollaston",
+          "player1Score": 4,
+          "player2Score": 1,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            63,
+            54
+          ],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Pang Junxu",
+          "player2": "Mark Selby",
+          "player1Score": 4,
+          "player2Score": 1,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            129,
+            73,
+            56
+          ],
+          "breaksPlayer2": [
+            77
+          ]
+        },
+        {
+          "player1": "Jimmy Robertson",
+          "player2": "Oliver Lines",
+          "player1Score": 4,
+          "player2Score": 3,
+          "bestOfFrames": 7,
+          "player1Country": "England",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            116,
+            95
+          ],
+          "breaksPlayer2": []
+        },
+        {
+          "player1": "Kyren Wilson",
+          "player2": "Hossein Vafaei",
+          "player1Score": 4,
+          "player2Score": 2,
+          "bestOfFrames": 7,
+          "player1Country": "England",
+          "player2Country": "Iran",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            117,
+            113,
+            74,
+            58
+          ],
+          "breaksPlayer2": [
+            106
+          ]
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "Yuan Sijun",
+          "player1Score": 4,
+          "player2Score": 1,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 32",
+          "date": "2026-12-16",
+          "breaksPlayer1": [
+            121,
+            87,
+            80
+          ],
+          "breaksPlayer2": [
+            56
           ]
         },
         {
@@ -1950,26 +2102,6 @@
           ]
         },
         {
-          "player1": "Jimmy Robertson",
-          "player2": "Ali Carter",
-          "player1Score": 4,
-          "player2Score": 3,
-          "bestOfFrames": 7,
-          "player1Country": "England",
-          "player2Country": "England",
-          "originalIndex": 0,
-          "round": "Last 64",
-          "date": "2026-12-15",
-          "breaksPlayer1": [
-            107,
-            88,
-            61
-          ],
-          "breaksPlayer2": [
-            75
-          ]
-        },
-        {
           "player1": "Neil Robertson",
           "player2": "Yao Pengcheng",
           "player1Score": 4,
@@ -1987,6 +2119,26 @@
           ],
           "breaksPlayer2": [
             125
+          ]
+        },
+        {
+          "player1": "Jimmy Robertson",
+          "player2": "Ali Carter",
+          "player1Score": 4,
+          "player2Score": 3,
+          "bestOfFrames": 7,
+          "player1Country": "England",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 64",
+          "date": "2026-12-15",
+          "breaksPlayer1": [
+            107,
+            88,
+            61
+          ],
+          "breaksPlayer2": [
+            75
           ]
         },
         {
@@ -2105,22 +2257,6 @@
           "breaksPlayer2": []
         },
         {
-          "player1": "Kyren Wilson",
-          "player2": "Jordan Brown",
-          "player1Score": 4,
-          "player2Score": 1,
-          "bestOfFrames": 7,
-          "player1Country": "England",
-          "player2Country": "Northern Ireland",
-          "originalIndex": 0,
-          "round": "Last 64",
-          "date": "2026-12-15",
-          "breaksPlayer1": [],
-          "breaksPlayer2": [
-            140
-          ]
-        },
-        {
           "player1": "Gary Wilson",
           "player2": "Matthew Selt",
           "player1Score": 4,
@@ -2136,6 +2272,22 @@
             52
           ],
           "breaksPlayer2": []
+        },
+        {
+          "player1": "Kyren Wilson",
+          "player2": "Jordan Brown",
+          "player1Score": 4,
+          "player2Score": 1,
+          "bestOfFrames": 7,
+          "player1Country": "England",
+          "player2Country": "Northern Ireland",
+          "originalIndex": 0,
+          "round": "Last 64",
+          "date": "2026-12-15",
+          "breaksPlayer1": [],
+          "breaksPlayer2": [
+            140
+          ]
         },
         {
           "player1": "Ben Woollaston",
