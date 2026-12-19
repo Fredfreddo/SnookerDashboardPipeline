@@ -1580,6 +1580,163 @@
       "cuetrackerURL": "https://cuetracker.net/tournaments/scottish-open/2026/8157",
       "matches": [
         {
+          "player1": "John Higgins",
+          "player2": "Si Jiahui",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "Scotland",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-19",
+          "breaksPlayer1": [
+            126,
+            117,
+            76,
+            73,
+            66
+          ],
+          "breaksPlayer2": [
+            92,
+            87,
+            69
+          ]
+        },
+        {
+          "player1": "Pang Junxu",
+          "player2": "Mark Williams",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "Wales",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-17",
+          "breaksPlayer1": [
+            102,
+            102,
+            69,
+            64,
+            58
+          ],
+          "breaksPlayer2": [
+            126,
+            96,
+            60
+          ]
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "Lyu Haotian",
+          "player1Score": 6,
+          "player2Score": 3,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-19",
+          "breaksPlayer1": [
+            75,
+            71,
+            71,
+            68,
+            64,
+            55
+          ],
+          "breaksPlayer2": [
+            67
+          ]
+        },
+        {
+          "player1": "Zhou Yuelong",
+          "player2": "Kyren Wilson",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Quarter-final",
+          "date": "2026-12-17",
+          "breaksPlayer1": [
+            113,
+            109,
+            89,
+            86,
+            81
+          ],
+          "breaksPlayer2": [
+            100,
+            62,
+            54
+          ]
+        },
+        {
+          "player1": "Lyu Haotian",
+          "player2": "Mark Allen",
+          "player1Score": 4,
+          "player2Score": 2,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "Northern Ireland",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-17",
+          "breaksPlayer1": [
+            142,
+            81,
+            76
+          ],
+          "breaksPlayer2": [
+            60
+          ]
+        },
+        {
+          "player1": "John Higgins",
+          "player2": "Barry Hawkins",
+          "player1Score": 4,
+          "player2Score": 3,
+          "bestOfFrames": 7,
+          "player1Country": "Scotland",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-17",
+          "breaksPlayer1": [
+            88
+          ],
+          "breaksPlayer2": [
+            128,
+            127,
+            88
+          ]
+        },
+        {
+          "player1": "Si Jiahui",
+          "player2": "Zhao Xintong",
+          "player1Score": 4,
+          "player2Score": 3,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-17",
+          "breaksPlayer1": [
+            66,
+            57,
+            50
+          ],
+          "breaksPlayer2": [
+            132,
+            96,
+            80
+          ]
+        },
+        {
           "player1": "Pang Junxu",
           "player2": "Jimmy Robertson",
           "player1Score": 4,
@@ -1638,6 +1795,44 @@
             79
           ],
           "breaksPlayer2": []
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "Zhang Anda",
+          "player1Score": 4,
+          "player2Score": 0,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-17",
+          "breaksPlayer1": [
+            140
+          ],
+          "breaksPlayer2": [
+            74
+          ]
+        },
+        {
+          "player1": "Zhou Yuelong",
+          "player2": "Tom Ford",
+          "player1Score": 4,
+          "player2Score": 3,
+          "bestOfFrames": 7,
+          "player1Country": "China",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Last 16",
+          "date": "2026-12-17",
+          "breaksPlayer1": [
+            92,
+            58
+          ],
+          "breaksPlayer2": [
+            67,
+            66
+          ]
         },
         {
           "player1": "Mark Allen",
