@@ -1576,9 +1576,84 @@
       ]
     },
     {
+      "name": "2026 Championship League",
+      "cuetrackerURL": "https://cuetracker.net/tournaments/championship-league/2026/8848",
+      "matches": []
+    },
+    {
       "name": "2026 Scottish Open",
       "cuetrackerURL": "https://cuetracker.net/tournaments/scottish-open/2026/8157",
       "matches": [
+        {
+          "player1": "Wu Yize",
+          "player2": "Zhou Yuelong",
+          "player1Score": 9,
+          "player2Score": 3,
+          "bestOfFrames": 17,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Final",
+          "date": "2026-12-20",
+          "breaksPlayer1": [
+            111,
+            97,
+            94,
+            86,
+            85,
+            69,
+            53
+          ],
+          "breaksPlayer2": [
+            66
+          ]
+        },
+        {
+          "player1": "Wu Yize",
+          "player2": "John Higgins",
+          "player1Score": 6,
+          "player2Score": 5,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "Scotland",
+          "originalIndex": 0,
+          "round": "Semi-final",
+          "date": "2026-12-19",
+          "breaksPlayer1": [
+            69,
+            66,
+            59,
+            56,
+            55
+          ],
+          "breaksPlayer2": [
+            120,
+            114,
+            69,
+            50
+          ]
+        },
+        {
+          "player1": "Zhou Yuelong",
+          "player2": "Pang Junxu",
+          "player1Score": 6,
+          "player2Score": 4,
+          "bestOfFrames": 11,
+          "player1Country": "China",
+          "player2Country": "China",
+          "originalIndex": 0,
+          "round": "Semi-final",
+          "date": "2026-12-19",
+          "breaksPlayer1": [
+            65,
+            56,
+            53
+          ],
+          "breaksPlayer2": [
+            86,
+            85
+          ]
+        },
         {
           "player1": "John Higgins",
           "player2": "Si Jiahui",
