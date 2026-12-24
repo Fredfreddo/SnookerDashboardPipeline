@@ -1580,19 +1580,58 @@
       "cuetrackerURL": "https://cuetracker.net/tournaments/championship-league/2026/8848",
       "matches": [
         {
-          "player1": "Luca Brecel",
-          "player2": "Gary Wilson",
+          "player1": "Jackson Page",
+          "player2": "Zak Surety",
           "player1Score": 3,
-          "player2Score": 0,
+          "player2Score": 2,
           "bestOfFrames": 5,
-          "player1Country": "Belgium",
+          "player1Country": "Wales",
           "player2Country": "England",
           "originalIndex": 0,
-          "round": "Group 1",
-          "date": "2026-12-21",
+          "round": "Group 1 - Final",
+          "date": "2026-12-22",
           "breaksPlayer1": [
-            91,
-            56
+            65
+          ],
+          "breaksPlayer2": [
+            106
+          ]
+        },
+        {
+          "player1": "Jackson Page",
+          "player2": "Luca Brecel",
+          "player1Score": 3,
+          "player2Score": 2,
+          "bestOfFrames": 5,
+          "player1Country": "Wales",
+          "player2Country": "Belgium",
+          "originalIndex": 0,
+          "round": "Group 1 - Semi-final",
+          "date": "2026-12-22",
+          "breaksPlayer1": [
+            76,
+            54
+          ],
+          "breaksPlayer2": [
+            65,
+            62
+          ]
+        },
+        {
+          "player1": "Zak Surety",
+          "player2": "Hossein Vafaei",
+          "player1Score": 3,
+          "player2Score": 1,
+          "bestOfFrames": 5,
+          "player1Country": "England",
+          "player2Country": "Iran",
+          "originalIndex": 0,
+          "round": "Group 1 - Semi-final",
+          "date": "2026-12-22",
+          "breaksPlayer1": [
+            137,
+            86,
+            53
           ],
           "breaksPlayer2": []
         },
@@ -1655,39 +1694,19 @@
           ]
         },
         {
-          "player1": "Stan Moody",
+          "player1": "Luca Brecel",
           "player2": "Gary Wilson",
           "player1Score": 3,
-          "player2Score": 2,
+          "player2Score": 0,
           "bestOfFrames": 5,
-          "player1Country": "England",
+          "player1Country": "Belgium",
           "player2Country": "England",
           "originalIndex": 0,
           "round": "Group 1",
           "date": "2026-12-21",
           "breaksPlayer1": [
-            71
-          ],
-          "breaksPlayer2": [
-            71,
+            91,
             56
-          ]
-        },
-        {
-          "player1": "Stan Moody",
-          "player2": "Luca Brecel",
-          "player1Score": 3,
-          "player2Score": 0,
-          "bestOfFrames": 5,
-          "player1Country": "England",
-          "player2Country": "Belgium",
-          "originalIndex": 0,
-          "round": "Group 1",
-          "date": "2026-12-22",
-          "breaksPlayer1": [
-            102,
-            78,
-            68
           ],
           "breaksPlayer2": []
         },
@@ -1712,43 +1731,40 @@
           ]
         },
         {
-          "player1": "Jackson Page",
-          "player2": "Stan Moody",
+          "player1": "Stan Moody",
+          "player2": "Luca Brecel",
           "player1Score": 3,
           "player2Score": 0,
           "bestOfFrames": 5,
-          "player1Country": "Wales",
-          "player2Country": "England",
+          "player1Country": "England",
+          "player2Country": "Belgium",
           "originalIndex": 0,
           "round": "Group 1",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "breaksPlayer1": [
-            68,
-            65
+            102,
+            78,
+            68
           ],
-          "breaksPlayer2": [
-            61
-          ]
+          "breaksPlayer2": []
         },
         {
-          "player1": "Jackson Page",
+          "player1": "Stan Moody",
           "player2": "Gary Wilson",
           "player1Score": 3,
           "player2Score": 2,
           "bestOfFrames": 5,
-          "player1Country": "Wales",
+          "player1Country": "England",
           "player2Country": "England",
           "originalIndex": 0,
           "round": "Group 1",
           "date": "2026-12-21",
           "breaksPlayer1": [
-            73,
-            61,
-            52
+            71
           ],
           "breaksPlayer2": [
-            135,
-            81
+            71,
+            56
           ]
         },
         {
@@ -1790,38 +1806,43 @@
           ]
         },
         {
-          "player1": "Zak Surety",
+          "player1": "Jackson Page",
+          "player2": "Gary Wilson",
+          "player1Score": 3,
+          "player2Score": 2,
+          "bestOfFrames": 5,
+          "player1Country": "Wales",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Group 1",
+          "date": "2026-12-21",
+          "breaksPlayer1": [
+            73,
+            61,
+            52
+          ],
+          "breaksPlayer2": [
+            135,
+            81
+          ]
+        },
+        {
+          "player1": "Jackson Page",
           "player2": "Stan Moody",
           "player1Score": 3,
           "player2Score": 0,
           "bestOfFrames": 5,
-          "player1Country": "England",
+          "player1Country": "Wales",
           "player2Country": "England",
           "originalIndex": 0,
           "round": "Group 1",
-          "date": "2026-12-22",
+          "date": "2026-12-21",
           "breaksPlayer1": [
-            113,
-            79,
-            59
+            68,
+            65
           ],
-          "breaksPlayer2": []
-        },
-        {
-          "player1": "Zak Surety",
-          "player2": "Hossein Vafaei",
-          "player1Score": 3,
-          "player2Score": 2,
-          "bestOfFrames": 5,
-          "player1Country": "England",
-          "player2Country": "Iran",
-          "originalIndex": 0,
-          "round": "Group 1",
-          "date": "2026-12-22",
-          "breaksPlayer1": [],
           "breaksPlayer2": [
-            67,
-            50
+            61
           ]
         },
         {
@@ -1843,19 +1864,37 @@
           ]
         },
         {
-          "player1": "Hossein Vafaei",
-          "player2": "Gary Wilson",
+          "player1": "Zak Surety",
+          "player2": "Hossein Vafaei",
+          "player1Score": 3,
+          "player2Score": 2,
+          "bestOfFrames": 5,
+          "player1Country": "England",
+          "player2Country": "Iran",
+          "originalIndex": 0,
+          "round": "Group 1",
+          "date": "2026-12-22",
+          "breaksPlayer1": [],
+          "breaksPlayer2": [
+            67,
+            50
+          ]
+        },
+        {
+          "player1": "Zak Surety",
+          "player2": "Stan Moody",
           "player1Score": 3,
           "player2Score": 0,
           "bestOfFrames": 5,
-          "player1Country": "Iran",
+          "player1Country": "England",
           "player2Country": "England",
           "originalIndex": 0,
           "round": "Group 1",
           "date": "2026-12-22",
           "breaksPlayer1": [
-            101,
-            65
+            113,
+            79,
+            59
           ],
           "breaksPlayer2": []
         },
@@ -1879,6 +1918,23 @@
           "breaksPlayer2": [
             64
           ]
+        },
+        {
+          "player1": "Hossein Vafaei",
+          "player2": "Gary Wilson",
+          "player1Score": 3,
+          "player2Score": 0,
+          "bestOfFrames": 5,
+          "player1Country": "Iran",
+          "player2Country": "England",
+          "originalIndex": 0,
+          "round": "Group 1",
+          "date": "2026-12-22",
+          "breaksPlayer1": [
+            101,
+            65
+          ],
+          "breaksPlayer2": []
         },
         {
           "player1": "Hossein Vafaei",
